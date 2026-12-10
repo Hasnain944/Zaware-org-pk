@@ -1,0 +1,23 @@
+Zaware final update - 10 Dec 2026
+
+What this update fixes
+- Mobile network now uses a taller responsive canvas and a collision-resolution pass so client nodes do not stack after edge clamping. Desktop retains the original radial composition.
+- New client categories are placed on a separate outer orbit; the original four divisions remain in their original teal style and every client remains orange.
+- Client labels wrap more cleanly and the network keeps the navy background, glow, radial lines and Urbanist font.
+- Insights cards and filter chips are generated from the saved published insight records. A new category such as WordPress gets its own filter chip; an insight in an existing category appears under that existing chip.
+- Insight cards now use category-appropriate SVG icons (including a WordPress-style mark) or the optional image URL supplied in Admin, instead of the generic Z placeholder.
+- The Zaware logo intro is restored even if the saved page body is missing its preloader element. It shows on the first Home visit in a browser tab/session; a fresh session key ensures older builds do not suppress it.
+- This project is isolated from the older 5173 project: Vite is fixed to 5174 and its API proxy targets port 5002. The API defaults to port 5002.
+
+Important setup
+1. Stop both running development servers with Ctrl+C.
+2. Extract this ZIP into a NEW, separate folder. Do not overwrite or run it from the old 5173 project's folder.
+3. To preserve the current updated project's content, copy server/data from the CURRENT 5174 project into this new project's server/data. Do not copy the old 5173 project's database.
+4. If copying the current 5174 project's .env, verify that PORT=5002. Keep its JWT_SECRET and other credentials. Do not copy the old 5173 project's .env.
+5. Run in PowerShell:
+   npm.cmd install
+   npm.cmd test
+   npm.cmd run dev
+6. Open http://localhost:5174. This project's API uses http://localhost:5002.
+
+The old project on 5173 remains separate. Admin changes in one project should not affect the other.

@@ -1,0 +1,10 @@
+.loading,.load-error{min-height:100vh;display:grid;place-content:center;text-align:center;padding:30px;font-family:Arial,sans-serif;color:#102033}
+#legacy-root{min-height:100vh}
+/* Keep the original first-visit Zaware logo intro overlay. */
+/* Keep the original homepage's specific mobile dimensions; inner pages use style.css. */
+@media(max-width:600px){#legacy-root[data-page="home"] .stage{height:470px}}
+@media(max-width:700px){#legacy-root .nw{min-height:740px;height:auto}}
+.service-empty{padding:28px 0;color:var(--muted,#667085);font-size:16px}
+
+/* Clear, consistent legend for the shared responsive Zaware network. */
+#legacy-root .nw canvas{touch-action:pan-y}

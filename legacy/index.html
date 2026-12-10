@@ -1,0 +1,460 @@
+<!DOCTYPE html><html lang="en"><head><script>try{if(sessionStorage.zpre)document.documentElement.classList.add("nopre")}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaware | Business Consultancy &amp; Technology Group</title>
+<meta name="description" content="Zaware is a technology and business consultancy group working with clients across software development, education and training, e-commerce and AI automation.">
+<meta name="theme-color" content="#102033">
+<meta property="og:title" content="Zaware | Business Consultancy &amp; Technology Group">
+<meta property="og:description" content="Building connected businesses for a smarter future — software, education, e-commerce and AI.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE energetic tech group · IDEA a glowing control board of clients
+   PICTURE floating 3D division tiles around the ZE core, light waves below
+   COLOUR Navy Sunrise: #102033 field, #F26A3D action, #10B7A5 glow · TYPE Urbanist + Urbanist
+   LAYOUT dark hero + stat strip, light ecosystem cards, tabs, clients, insights */
+:root{color-scheme:light;--d:#102033;--d2:#16304A;--a:#F26A3D;--hi:#10B7A5;--hit:#0B8C7E;--s:#10B7A5;--l:#F3F6F8;--ink:#0C1826;--on:#FFFFFF;--ons:#0b1620;
+--hf:"Urbanist",system-ui,sans-serif;--bf:"Urbanist",system-ui,sans-serif;
+--at:color-mix(in srgb,var(--hi) 16%,#fff);--sti:color-mix(in srgb,var(--s) 16%,#fff)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--l);color:var(--ink);font:16.5px/1.6 var(--bf);overflow-x:clip}
+a{color:inherit}h1,h2,h3,h4{font-family:var(--hf);line-height:1.08;margin:0 0 .45em;text-wrap:balance;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(38px,5.4vw,66px);font-weight:800}h2{font-size:clamp(30px,3.8vw,46px)}h3{font-size:21px}p{margin:0 0 1em}
+.w{max-width:1280px;margin:0 auto}.band{padding:clamp(56px,7vw,104px) max(4vw,16px)}
+.hl-s{color:var(--s)}.hl-a{color:var(--hi)}
+.eye{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--hit);font-weight:700;font-size:14px;letter-spacing:.04em}
+.eye::before,.eye::after{content:"";width:24px;height:2px;background:var(--hi)}
+.cen{text-align:center;max-width:760px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:14px;background:var(--a);color:var(--on);font:700 16px var(--hf);text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px color-mix(in srgb,var(--a) 40%,transparent);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px color-mix(in srgb,var(--a) 55%,transparent)}
+.btn.gh{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none}
+:focus-visible{outline:3px solid var(--s);outline-offset:3px}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--d) 88%,transparent);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;gap:18px;padding:14px max(4vw,16px);max-width:1360px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:800 26px var(--hf);text-decoration:none}.logo em{font-style:normal;color:var(--hi)}
+.links{display:flex;gap:4px;margin:0 auto;align-items:center}
+.links>a,.dd>button{color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px;font:500 16px var(--bf);background:none;border:0;cursor:pointer;position:relative;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.links>a.on::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:3px;border-radius:3px;background:var(--hi)}
+.links>a:hover,.dd>button:hover{background:rgba(255,255,255,.08)}
+.dd{position:relative}.menu{position:absolute;top:calc(100% + 8px);left:-20px;width:320px;background:#fff;color:var(--ink);border-radius:16px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.3);display:none}
+.dd.open .menu{display:grid}.menu a{display:grid;padding:10px 12px;border-radius:10px;text-decoration:none}.menu a:hover{background:var(--sti)}.menu small{opacity:.65;font-size:13px}
+.acts{display:flex;gap:10px}.acts .btn{min-height:46px;padding:0 20px;font-size:15px}
+.burger{display:none;background:none;border:1.5px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font:600 15px var(--bf);margin-left:auto}
+/* hero */
+.hero{position:relative;background:radial-gradient(1000px 600px at 80% 30%,color-mix(in srgb,var(--s) 22%,transparent),transparent 60%),var(--d);color:#fff;overflow:hidden;padding:clamp(40px,6vw,80px) max(4vw,16px) 0}
+.waves{position:absolute;left:0;right:0;bottom:0;width:100%;height:85%;pointer-events:none}
+.wv{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(-60px) translateY(10px)}}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;margin-bottom:22px}
+.badge i{width:9px;height:9px;border-radius:50%;background:var(--s);box-shadow:0 0 0 4px color-mix(in srgb,var(--s) 30%,transparent)}
+.hero .lead{font-size:19px;opacity:.88;max-width:54ch}.cta{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:30px 0 10px}
+.play{display:inline-flex;align-items:center;gap:12px;background:none;border:0;color:#fff;font:600 16px var(--hf);cursor:pointer;min-height:48px}
+.play span{width:46px;height:46px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center}
+.stage{height:clamp(380px,42vw,540px);perspective:1400px;display:grid;place-items:center}
+.board{position:relative;width:min(520px,92%);aspect-ratio:1;transform:rotateX(52deg) rotateZ(-38deg);transform-style:preserve-3d;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:rotateX(52deg) rotateZ(-38deg) translateZ(14px)}}
+.board::before{content:"";position:absolute;inset:6%;border-radius:40px;background:color-mix(in srgb,var(--s) 18%,transparent);border:2px solid color-mix(in srgb,var(--s) 60%,transparent);box-shadow:0 0 60px color-mix(in srgb,var(--s) 40%,transparent),inset 0 0 40px color-mix(in srgb,var(--hi) 25%,transparent);transform:translateZ(-30px)}
+.tile,.core{position:absolute;width:36%;aspect-ratio:1;border-radius:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-decoration:none;text-align:center;transform-style:preserve-3d;transition:transform .3s}
+.tile{color:var(--d);font:700 clamp(15px,1.7vw,21px)/1.15 var(--hf);padding:12px}
+.tile.a{background:linear-gradient(160deg,#fff,var(--at));box-shadow:0 0 0 2px color-mix(in srgb,var(--hi) 60%,transparent),-10px 14px 0 color-mix(in srgb,var(--hi) 55%,var(--d)),0 30px 50px rgba(0,0,0,.35)}
+.tile.s{background:linear-gradient(160deg,#fff,var(--sti));box-shadow:0 0 0 2px color-mix(in srgb,var(--s) 60%,transparent),-10px 14px 0 color-mix(in srgb,var(--s) 55%,var(--d)),0 30px 50px rgba(0,0,0,.35)}
+.tile.a .ti{color:var(--hi)}.tile.s .ti{color:color-mix(in srgb,var(--s) 75%,#000)}
+.tile:hover{transform:translateZ(28px)}
+.t-education{top:0;left:0}.t-ai{top:0;right:0}.t-software{bottom:0;left:0}.t-ecommerce{bottom:0;right:0}
+.core{width:30%;left:35%;top:35%;background:#fff;transform:translateZ(40px);box-shadow:-12px 16px 0 #cfd8de,0 40px 70px rgba(0,0,0,.45)}
+.stats{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.14);margin-top:24px}
+.st{display:flex;gap:14px;align-items:center;padding:24px 20px}.st+.st{border-left:1px solid rgba(255,255,255,.14)}
+.st>span{color:var(--s)}.st b{display:block;font:700 17px var(--hf)}.st small{opacity:.75;font-size:14px}
+/* ecosystem */
+.ecos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.eco{position:relative;border-radius:20px;padding:26px 24px 70px;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.eco.s{background:linear-gradient(160deg,var(--sti),#fff)}.eco.a{background:linear-gradient(160deg,var(--at),#fff)}
+.eco:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(0,0,0,.1)}
+.eco .ei{display:block;margin-bottom:18px}.eco.s .ei{color:color-mix(in srgb,var(--s) 80%,#000)}.eco.a .ei{color:var(--hi)}
+.eco p{font-size:15.5px;opacity:.8;margin:0}
+.go{position:absolute;right:20px;bottom:20px;width:42px;height:42px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.eco.s .go{color:color-mix(in srgb,var(--s) 80%,#000)}.eco.a .go{color:var(--hi)}
+/* services tabs */
+.svc{background:#fff}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 24px}
+.tb{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1.5px solid rgba(0,0,0,.12);background:#fff;font:600 15px var(--bf);color:var(--ink);cursor:pointer}
+.tb[aria-selected=true]{background:var(--d);color:#fff;border-color:var(--d)}
+.pn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;background:var(--l);border-radius:24px;padding:clamp(24px,4vw,44px);position:relative}
+.pn[hidden]{display:none}.anchor{position:absolute;top:-140px}
+.pn ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}.pn li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:16px 18px;font-weight:600}
+.pn li svg{color:var(--s);flex:none}.via{opacity:.8}
+/* clients */
+.vens{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:40px}
+.ven{background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;border:1px solid rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s}
+.ven:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,0,0,.09)}
+.vh{display:flex;gap:14px;align-items:center;margin-bottom:12px}.vh h3{margin:0}.vh small{opacity:.65;font-size:14px}
+.mono{width:54px;height:54px;flex:none;border-radius:16px;display:grid;place-items:center;background:var(--d);color:#fff;font:800 19px var(--hf);box-shadow:inset 0 -4px 0 var(--hi)}
+.ven ul{padding-left:20px;margin:0 0 18px;font-size:15px}
+.vl{margin-top:auto;display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:10px 16px;border-radius:12px;background:var(--d);color:#fff;text-decoration:none;font-weight:600;min-height:44px}
+.vl:hover{background:var(--a);color:var(--on)}.vl.soon{background:var(--l);color:var(--ink)}
+/* process */
+.proc{background:var(--d);color:#fff;position:relative;overflow:hidden}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.steps li{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:24px}
+.steps span{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--hi);color:#fff;font:800 18px var(--hf);margin-bottom:16px}
+.steps p{opacity:.8;margin:0}
+/* insights */
+.ins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.in{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;padding-bottom:22px}
+.ib{height:150px;display:grid;place-items:center;margin-bottom:18px}.ib.a{background:linear-gradient(135deg,var(--at),var(--hi));color:#fff}.ib.s{background:linear-gradient(135deg,var(--sti),var(--s));color:var(--d)}
+.in small,.in h3,.in p,.in a{margin-left:22px;margin-right:22px}.in small{color:var(--hit);font-weight:700}
+.in a{margin-top:auto;font-weight:700;text-decoration:none;display:inline-flex;gap:6px;align-items:center;color:var(--d)}
+.note{font-size:13px;opacity:.65;margin-top:14px}
+/* partner */
+.pt{border-radius:28px;background:radial-gradient(600px 300px at 90% 0,color-mix(in srgb,var(--s) 40%,transparent),transparent),radial-gradient(500px 300px at 0 100%,color-mix(in srgb,var(--hi) 35%,transparent),transparent),var(--d);color:#fff;padding:clamp(32px,5vw,64px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.pt h2{margin:0 0 8px}.pt p{opacity:.85;margin:0;max-width:52ch}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px}
+.cinfo{display:grid;gap:14px;margin-top:24px}.cinfo div{background:#fff;border-radius:14px;padding:14px 18px}.cinfo b{display:block;font-size:14px;opacity:.6;font-weight:600}
+form{background:#fff;border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;gap:14px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{font:16px var(--bf);padding:12px 14px;border-radius:12px;border:1.5px solid rgba(0,0,0,.15);min-height:50px;width:100%;background:#fff;color:var(--ink)}textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--s);outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--s) 25%,transparent)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.ok.err{background:#FDE4DC;color:#7A2210}
+.ok{display:none;background:var(--sti);padding:14px;border-radius:12px;font-weight:600}
+/* footer */
+footer{background:var(--d);color:#fff;padding:60px max(4vw,16px) 28px}
+.fg{display:grid;grid-template-columns:1.4fr repeat(4,minmax(0,1fr));gap:28px}footer h4{font-size:16px;color:var(--s)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none;opacity:.85}footer a:hover{opacity:1;text-decoration:underline}
+.oth{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 20px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.oth a{display:inline-flex;align-items:center;gap:4px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-size:14px;opacity:1}.oth a[aria-current]{background:#fff;color:var(--d)}.oth i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px;opacity:.7}
+/* modal */
+.mod{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.6);display:none;place-items:center;padding:16px}.mod.open{display:grid}
+.mb{background:var(--d);color:#fff;border-radius:24px;max-width:640px;width:100%;padding:32px;position:relative;border:1px solid color-mix(in srgb,var(--s) 50%,transparent)}
+.mb .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:12px;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:22px;cursor:pointer}
+.slide{display:none}.slide.on{display:block}.slide .si{color:var(--s);margin-bottom:12px}
+.bar{display:flex;gap:6px;margin-top:22px}.bar i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}.bar i b{display:block;height:100%;width:0;background:var(--hi)}
+.bar i.done b{width:100%}.bar i.run b{animation:fill 4s linear forwards}@keyframes fill{to{width:100%}}
+@media(prefers-reduced-motion:reduce){.wv,.board{animation:none}html{scroll-behavior:auto}}
+@media(max-width:1100px){.acts .gh{display:none}.ecos{grid-template-columns:repeat(2,minmax(0,1fr))}.fg{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(3){border-left:0}}
+@media(max-width:920px){.burger{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--d);flex-direction:column;align-items:stretch;padding:12px}.links.open{display:flex}.menu{position:static;width:auto;box-shadow:none}.acts{display:none}
+.hg,.ct,.pn{grid-template-columns:1fr}.ins,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ecos,.ins,.steps,.row,.fg{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.st+.st{border-left:0;border-top:1px solid rgba(255,255,255,.14)}.stage{height:470px}}
+/* ===== 3D UPGRADE LAYER (colors unchanged: --d --a --hi --s) ===== */
+.stage{position:relative}
+.gl{position:absolute;inset:-6% -4%;width:108%;height:112%;display:block;cursor:grab;z-index:2}
+.gl:active{cursor:grabbing}
+.has-gl .board{opacity:0;pointer-events:none;position:absolute}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(16,183,165,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(16,183,165,.07) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);pointer-events:none}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;left:0;top:0;pointer-events:none;background:radial-gradient(circle,color-mix(in srgb,var(--hi) 28%,transparent),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s;opacity:0;z-index:1}
+.hero:hover .glow{opacity:1}
+.hero h1 .hl-s{background:linear-gradient(100deg,var(--hi),#fff 45%,var(--hi));background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+.prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--hi),var(--a));z-index:100}
+.rv{opacity:0;transform:translateY(46px) rotateX(10deg);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--dl,0s)}
+.rv.is-in{opacity:1;transform:none}
+.tl{transform-style:preserve-3d;will-change:transform;transition:transform .15s ease-out,box-shadow .25s}
+.tl>*{transform:translateZ(18px)}
+.eco,.ven,.in,.steps li{position:relative}
+.eco::before,.ven::before,.in::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--hi) 22%,transparent),transparent 70%)}
+.eco:hover::before,.ven:hover::before,.in:hover::before{opacity:1}
+.eco:hover,.ven:hover,.in:hover{box-shadow:0 30px 60px rgba(16,32,51,.18),0 0 0 1.5px color-mix(in srgb,var(--hi) 45%,transparent)}
+.steps li{transition:transform .3s,background .3s,border-color .3s}
+.steps li:hover{transform:translateY(-8px);background:rgba(16,183,165,.1);border-color:var(--hi)}
+.steps span{box-shadow:0 0 0 6px color-mix(in srgb,var(--hi) 22%,transparent),0 10px 24px rgba(16,183,165,.45)}
+.st{transition:background .3s}.st:hover{background:rgba(255,255,255,.05)}
+.st>span{filter:drop-shadow(0 0 10px var(--s))}
+.pt{position:relative;overflow:hidden}
+.pt::before{content:"";position:absolute;inset:-60%;background:conic-gradient(from 0deg,transparent 0 70%,color-mix(in srgb,var(--hi) 35%,transparent) 85%,transparent);animation:spin 9s linear infinite;pointer-events:none}
+.pt::after{content:"";position:absolute;inset:2px;border-radius:26px;background:radial-gradient(600px 300px at 90% 0,color-mix(in srgb,var(--s) 40%,transparent),transparent),radial-gradient(500px 300px at 0 100%,color-mix(in srgb,var(--hi) 35%,transparent),transparent),var(--d);pointer-events:none}
+.pt>*{position:relative;z-index:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mono{transition:transform .4s}.ven:hover .mono{transform:rotateY(360deg)}
+.logo svg{transition:transform .6s}.logo:hover svg{transform:rotateY(360deg)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 .hl-s,.pt::before{animation:none}}
+@media(hover:none){.tl{transform:none!important}}
+/* ===== NETWORK + MARQUEE + COUNTERS ===== */
+.mq{background:var(--d2);border-block:1px solid color-mix(in srgb,var(--hi) 35%,transparent);overflow:hidden;color:#fff;position:relative}
+.mq::before,.mq::after{content:"";position:absolute;top:0;bottom:0;width:90px;z-index:2;pointer-events:none}
+.mq::before{left:0;background:linear-gradient(90deg,var(--d2),transparent)}.mq::after{right:0;background:linear-gradient(-90deg,var(--d2),transparent)}
+.mqt{display:flex;width:max-content;animation:mq 38s linear infinite}.mq:hover .mqt{animation-play-state:paused}
+.mqt span{display:inline-flex;align-items:center;gap:26px;padding:18px 13px;font:700 17px var(--hf);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.mqt span::after{content:"";width:9px;height:9px;background:var(--a);transform:rotate(45deg);box-shadow:0 0 12px var(--a)}
+.mqt span:nth-child(even){color:var(--s)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.net{background:radial-gradient(900px 500px at 50% 45%,color-mix(in srgb,var(--s) 16%,transparent),transparent 70%),var(--d);color:#fff;position:relative;overflow:hidden}
+.net .eye{color:var(--s)}.net h2{max-width:20ch;margin-inline:auto}
+.net .cen p{opacity:.85;font-size:18px}
+.nw{position:relative;margin-top:28px;height:clamp(500px,56vw,680px)}
+.nw canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px}
+.nums div{text-align:center;padding:26px 12px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.nums div:hover{transform:translateY(-6px);border-color:var(--hi)}
+.nums div::after{content:"";position:absolute;left:20%;right:20%;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--hi),var(--a))}
+.nums b{display:block;font:800 clamp(40px,5vw,64px)/1 var(--hf);background:linear-gradient(180deg,#fff,var(--s));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums small{display:block;margin-top:8px;font:600 15px var(--bf);opacity:.8;letter-spacing:.04em}
+.hint{text-align:center;font-size:14px;opacity:.6;margin:6px 0 0}
+@media(max-width:700px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nw{height:560px}}
+@media(prefers-reduced-motion:reduce){.mqt{animation:none}}
+</style><style>.pre{display:none}</style><link rel="stylesheet" href="assets/fx.css"><script src="assets/config.js"></script></head><body><div class="pre" id="pre" aria-hidden="true"><svg viewBox="100 160 500 380"><polygon class="p1" points="166,178 510,178 202,522 118,522 364,232 122,232"/><polygon class="p2" points="520,192 538,192 538,282 478,352 578,352 550,410 420,410 384,458 540,458 540,522 244,522"/></svg><b>Zawar<em>e</em></b><i></i></div>
+<header class="top"><nav class="nav" aria-label="Main">
+<a class="logo" href="#home"><svg width="42" height="42" viewBox="0 0 700 700" aria-hidden="true"><rect x="40" y="40" width="620" height="620" rx="120" fill="#fff" stroke="#fff" stroke-width="22"/><polygon fill="#102033" points="166,178 510,178 202,522 118,522 364,232 122,232"/><polygon fill="#10B7A5" points="520,192 538,192 538,282 478,352 578,352 550,410 420,410 384,458 540,458 540,522 244,522"/></svg><span>Zawar<em>e</em></span></a>
+<button class="burger" id="bg" aria-expanded="false" aria-controls="lk">Menu</button>
+<div class="links" id="lk"><a class="on" href="#home">Home</a><a href="about.html">About</a>
+<div class="dd" id="dd"><button aria-expanded="false" aria-haspopup="true" id="ddb">Our Clients <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button><div class="menu"><a href="https://zeviqai.co.uk/" target="_blank" rel="noopener"><b>ZevIQ AI</b><small>Artificial Intelligence · UK</small></a><a href="https://hcalondon.co.uk/" target="_blank" rel="noopener"><b>HCA London</b><small>Healthcare Education · UK</small></a><a href="https://inspireclick.co.uk/" target="_blank" rel="noopener"><b>Inspire Click</b><small>E-commerce · UK</small></a><a href="https://shadbaad.pk/" target="_blank" rel="noopener"><b>ShadBaad Virsa</b><small>Apparel · Pakistan</small></a><a href="https://inclicks.co.uk/" target="_blank" rel="noopener"><b>Inclick</b><small>E-commerce · UK</small></a></div></div>
+<a href="services.html">Services</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></div>
+<div class="acts"><a class="btn gh" href="contact.html">Get in Touch</a><a class="btn" href="partner.html">Partner With Us <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><svg class="waves" viewBox="0 0 1600 720" preserveAspectRatio="none" aria-hidden="true"><g class="wv"><polyline points="0,520.0 40,532.2 80,543.8 120,554.4 160,563.5 200,570.7 240,575.7 280,578.4 320,578.8 360,576.8 400,572.8 440,567.0 480,559.8 520,551.7 560,543.1 600,534.6 640,526.6 680,519.7 720,514.2 760,510.3 800,508.3 840,508.3 880,510.2 920,513.8 960,518.9 1000,525.1 1040,531.9 1080,539.0 1120,545.7 1160,551.7 1200,556.4 1240,559.5 1280,560.7 1320,559.8 1360,556.7 1400,551.4 1440,544.1 1480,535.2 1520,524.8 1560,513.6 1600,501.9" fill="none" stroke="#10B7A5" stroke-width="1" opacity="0.75"/><polyline points="0,549.7 40,561.5 80,571.9 120,580.4 160,586.8 200,590.7 240,592.1 280,591.0 320,587.5 360,582.0 400,574.7 440,566.1 480,556.9 520,547.4 560,538.3 600,530.0 640,523.1 680,517.9 720,514.6 760,513.4 800,514.3 840,517.3 880,521.9 920,528.1 960,535.2 1000,542.8 1040,550.4 1080,557.4 1120,563.3 1160,567.8 1200,570.3 1240,570.7 1280,568.8 1320,564.5 1360,558.1 1400,549.6 1440,539.4 1480,528.0 1520,515.9 1560,503.7 1600,491.9" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.70"/><polyline points="0,579.3 40,589.3 80,597.1 120,602.4 160,605.0 200,604.9 240,602.2 280,597.1 320,589.9 360,581.2 400,571.4 440,561.1 480,550.8 520,541.3 560,533.0 600,526.3 640,521.6 680,519.0 720,518.8 760,520.8 800,524.9 840,530.7 880,537.9 920,545.9 960,554.1 1000,562.1 1040,569.3 1080,575.1 1120,579.1 1160,580.9 1200,580.3 1240,577.3 1280,571.8 1320,564.0 1360,554.2 1400,542.9 1440,530.5 1480,517.7 1520,505.0 1560,493.1 1600,482.5" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.66"/><polyline points="0,606.4 40,613.2 80,617.3 120,618.4 160,616.7 200,612.2 240,605.4 280,596.7 320,586.5 360,575.5 400,564.3 440,553.6 480,543.8 520,535.6 560,529.3 600,525.3 640,523.8 680,524.7 720,527.9 760,533.2 800,540.2 840,548.4 880,557.2 920,566.0 960,574.3 1000,581.4 1040,586.9 1080,590.2 1120,591.1 1160,589.4 1200,585.1 1240,578.3 1280,569.1 1320,558.1 1360,545.7 1400,532.5 1440,519.1 1480,506.1 1520,494.3 1560,484.1 1600,476.2" fill="none" stroke="#10B7A5" stroke-width="1" opacity="0.61"/><polyline points="0,628.8 40,631.3 80,630.8 120,627.3 160,621.1 200,612.6 240,602.2 280,590.7 320,578.7 360,566.8 400,555.7 440,545.9 480,538.0 520,532.4 560,529.4 600,529.0 640,531.1 680,535.7 720,542.2 760,550.4 800,559.5 840,569.1 880,578.3 920,586.7 960,593.6 1000,598.6 1040,601.1 1080,600.9 1120,598.0 1160,592.2 1200,584.0 1240,573.5 1280,561.3 1320,547.8 1360,533.9 1400,520.0 1440,507.0 1480,495.5 1520,486.0 1560,479.1 1600,475.0" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.57"/><polyline points="0,644.4 40,642.0 80,636.6 120,628.6 160,618.4 200,606.6 240,593.9 280,581.0 320,568.5 360,557.3 400,547.7 440,540.5 480,535.8 520,533.8 560,534.7 600,538.2 640,544.1 680,552.0 720,561.3 760,571.3 800,581.5 840,591.1 880,599.4 920,605.9 960,610.0 1000,611.5 1040,610.1 1080,605.8 1120,598.6 1160,588.9 1200,577.1 1240,563.7 1280,549.4 1320,534.8 1360,520.7 1400,507.9 1440,496.9 1480,488.3 1520,482.7 1560,480.1 1600,480.9" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.52"/><polyline points="0,652.0 40,644.7 80,634.9 120,623.0 160,609.8 200,596.0 240,582.4 280,569.7 320,558.5 360,549.5 400,543.0 440,539.4 480,538.8 520,541.1 560,546.1 600,553.4 640,562.6 680,572.9 720,583.8 760,594.4 800,604.1 840,612.1 880,618.0 920,621.2 960,621.5 1000,618.8 1040,612.9 1080,604.2 1120,593.1 1160,579.9 1200,565.5 1240,550.4 1280,535.4 1320,521.3 1360,508.9 1400,498.7 1440,491.3 1480,487.0 1520,486.2 1560,488.9 1600,494.9" fill="none" stroke="#10B7A5" stroke-width="1" opacity="0.48"/><polyline points="0,651.5 40,639.8 80,626.4 120,611.9 160,597.3 200,583.2 240,570.4 280,559.6 320,551.3 360,545.8 400,543.5 440,544.4 480,548.3 520,554.8 560,563.6 600,574.0 640,585.3 680,596.8 720,607.7 760,617.3 800,624.9 840,629.9 880,632.0 920,631.0 960,626.7 1000,619.3 1040,609.0 1080,596.4 1120,582.0 1160,566.6 1200,550.9 1240,535.8 1280,521.9 1320,510.1 1360,500.9 1400,494.9 1440,492.4 1480,493.5 1520,498.1 1560,506.1 1600,517.1" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.43"/><polyline points="0,643.4 40,628.6 80,613.0 120,597.7 160,583.4 200,570.8 240,560.6 280,553.3 320,549.1 360,548.3 400,550.8 440,556.3 480,564.4 520,574.6 560,586.2 600,598.3 640,610.3 680,621.3 720,630.6 760,637.5 800,641.5 840,642.3 880,639.7 920,633.8 960,624.8 1000,612.9 1040,599.0 1080,583.5 1120,567.3 1160,551.2 1200,536.1 1240,522.7 1280,511.7 1320,503.9 1360,499.5 1400,498.8 1440,501.9 1480,508.7 1520,518.7 1560,531.7 1600,546.8" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.39"/><polyline points="0,629.7 40,613.3 80,597.5 120,583.2 160,571.1 200,561.8 240,555.6 280,553.0 320,553.8 360,558.0 400,565.3 440,575.0 480,586.5 520,599.1 560,612.0 600,624.3 640,635.1 680,643.9 720,649.9 760,652.7 800,652.0 840,647.8 880,640.1 920,629.4 960,616.0 1000,600.8 1040,584.3 1080,567.5 1120,551.2 1160,536.4 1200,523.7 1240,514.0 1280,507.6 1320,505.0 1360,506.4 1400,511.6 1440,520.6 1480,532.7 1520,547.5 1560,564.2 1600,582.0" fill="none" stroke="#10B7A5" stroke-width="1" opacity="0.34"/><polyline points="0,612.7 40,596.8 80,582.8 120,571.4 160,563.2 200,558.6 240,557.6 280,560.2 320,566.2 360,575.2 400,586.4 440,599.3 480,612.8 520,626.2 560,638.5 600,649.0 640,657.0 680,661.9 720,663.3 760,660.9 800,655.0 840,645.6 880,633.2 920,618.4 960,601.9 1000,584.6 1040,567.4 1080,551.2 1120,536.9 1160,525.3 1200,516.9 1240,512.3 1280,511.7 1320,515.3 1360,522.8 1400,533.9 1440,548.1 1480,564.7 1520,582.8 1560,601.5 1600,620.0" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.30"/><polyline points="0,595.8 40,582.4 80,572.0 120,565.2 160,562.2 200,563.0 240,567.6 280,575.5 320,586.2 360,598.9 400,612.8 440,627.1 480,640.8 520,653.0 560,662.9 600,669.9 640,673.4 680,673.2 720,669.1 760,661.3 800,650.1 840,636.1 880,619.9 920,602.4 960,584.5 1000,567.2 1040,551.3 1080,537.8 1120,527.4 1160,520.7 1200,518.0 1240,519.7 1280,525.5 1320,535.3 1360,548.6 1400,564.8 1440,583.0 1480,602.3 1520,621.8 1560,640.6 1600,657.7" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.26"/><polyline points="0,582.0 40,573.0 80,567.8 120,566.6 160,569.5 200,576.0 240,585.8 280,598.1 320,612.2 360,627.2 400,642.0 440,655.7 480,667.5 520,676.6 560,682.4 600,684.4 640,682.4 680,676.4 720,666.7 760,653.8 800,638.1 840,620.7 880,602.4 920,584.1 960,566.9 1000,551.6 1040,539.2 1080,530.3 1120,525.5 1160,525.0 1200,529.0 1240,537.2 1280,549.3 1320,564.7 1360,582.7 1400,602.4 1440,622.7 1480,642.8 1520,661.5 1560,678.0 1600,691.5" fill="none" stroke="#10B7A5" stroke-width="1" opacity="0.21"/><polyline points="0,574.5 40,571.2 80,572.0 120,577.0 160,585.6 200,597.2 240,611.1 280,626.5 320,642.2 360,657.3 400,670.9 440,682.1 480,690.1 520,694.4 560,694.6 600,690.7 640,682.8 680,671.2 720,656.5 760,639.4 800,620.9 840,601.9 880,583.5 920,566.7 960,552.3 1000,541.3 1040,534.2 1080,531.4 1120,533.3 1160,539.7 1200,550.3 1240,564.8 1280,582.2 1320,601.9 1360,622.8 1400,643.9 1440,664.1 1480,682.5 1520,698.2 1560,710.4 1600,718.6" fill="none" stroke="#10B7A5" stroke-width="1.4" opacity="0.16"/></g></svg><div class="w">
+<div class="hg"><div><span class="badge"><i></i>Business Consultancy &amp; Technology Group</span>
+<h1>Building connected businesses for a <span class="hl-s">smarter future</span><span class="hl-a">.</span></h1>
+<p class="lead">Zaware is a technology and business consultancy group, helping clients build and scale across software development, education, e-commerce and AI automation.</p>
+<div class="cta"><a class="btn" href="#clients">Explore Our Clients <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="play" id="pl"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7v10l8-5z" fill="currentColor"/></svg></span>Watch Overview</button></div></div>
+<div class="stage"><div class="board"><a class="tile t-software s" href="#software"><span class="ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span><b>Software Development</b></a><a class="tile t-education a" href="#education"><span class="ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span><b>Education & Training</b></a><a class="tile t-ecommerce s" href="#ecommerce"><span class="ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></span><b>E-commerce & Retail</b></a><a class="tile t-ai a" href="#ai"><span class="ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><b>AI & Automation</b></a><div class="core"><svg width="110" height="110" viewBox="0 0 700 700" aria-hidden="true"><rect x="40" y="40" width="620" height="620" rx="120" fill="#fff" stroke="#fff" stroke-width="0"/><polygon fill="#102033" points="166,178 510,178 202,522 118,522 364,232 122,232"/><polygon fill="#10B7A5" points="520,192 538,192 538,282 478,352 578,352 550,410 420,410 384,458 540,458 540,522 244,522"/></svg></div></div></div></div>
+<div class="stats"><div class="st"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-2 1-2 4-2 6 2 0 5 0 6-2M9 15l-3-3c2-6 7-9 14-9 0 7-3 12-9 14z"/><circle cx="14.5" cy="9.5" r="1.8"/></svg></span><div><b>Multiple clients</b><small>Across key industries</small></div></div><div class="st"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5z"/><path d="m2 13 10 5 10-5M2 17.5l10 5 10-5" opacity=".7"/></svg></span><div><b>Technology-driven</b><small>Scalable, modern solutions</small></div></div><div class="st"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14c3 0 5 2 5 5"/></svg></span><div><b>Growing ecosystem</b><small>Education, commerce & AI</small></div></div><div class="st"><span><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-5M10 20V10M16 20V6M22 20V3"/></svg></span><div><b>Long-term impact</b><small>People, businesses & communities</small></div></div></div></div></section>
+
+<div class="mq" aria-hidden="true"><div class="mqt"><span>Software Development</span><span>Education &amp; Training</span><span>E-commerce &amp; Retail</span><span>AI &amp; Automation</span><span>United Kingdom</span><span>Pakistan</span><span>Software Development</span><span>Education &amp; Training</span><span>E-commerce &amp; Retail</span><span>AI &amp; Automation</span><span>United Kingdom</span><span>Pakistan</span><span>Software Development</span><span>Education &amp; Training</span><span>E-commerce &amp; Retail</span><span>AI &amp; Automation</span><span>United Kingdom</span><span>Pakistan</span><span>Software Development</span><span>Education &amp; Training</span><span>E-commerce &amp; Retail</span><span>AI &amp; Automation</span><span>United Kingdom</span><span>Pakistan</span></div></div>
+<section class="band" id="about"><div class="w">
+<div class="cen"><p class="eye">OUR BUSINESS ECOSYSTEM</p><h2>A group of businesses, one <span class="hl-s" style="filter:brightness(.85)">shared vision</span></h2>
+<p style="font-size:18px;opacity:.8">We work with clients to build, manage and grow purpose-driven businesses that create real value for learners, businesses and communities in the UK, Pakistan and beyond.</p></div>
+<div class="ecos"><a class="eco s" href="#software"><span class="ei"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span><h3>Software Development</h3><p>Custom digital solutions that power businesses.</p><span class="go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="eco a" href="#education"><span class="ei"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span><h3>Education & Training</h3><p>Accredited online healthcare training through Healthcare Academy (HCA) London.</p><span class="go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="eco s" href="#ecommerce"><span class="ei"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></span><h3>E-commerce & Retail</h3><p>Digital commerce solutions with reach across the UK and Pakistan.</p><span class="go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="eco a" href="#ai"><span class="ei"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3>AI & Automation</h3><p>Intelligent solutions to automate, optimise and scale operations.</p><span class="go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></section>
+
+<section class="band net" id="network"><div class="w">
+<div class="cen"><p class="eye">THE NETWORK</p><h2>One core. Many clients. <span class="hl-s">All connected.</span></h2><p>Every Zaware client is supported by the same foundation of technology, people and purpose. Explore the network, then tap any client to visit them.</p></div>
+<div class="nw" id="nw"><canvas id="nc" role="img" aria-label="Network diagram: Zaware at the centre, connected to four divisions and five clients"></canvas></div>
+<p class="hint">Move your mouse over the network · click a client to open it</p>
+<div class="nums"><div><b data-n="5">0</b><small>Clients</small></div><div><b data-n="4">0</b><small>Divisions</small></div><div><b data-n="2">0</b><small>Countries</small></div><div><b data-n="1">0</b><small>Shared vision</small></div></div>
+</div></section>
+<section class="band svc" id="services"><div class="w">
+<p class="eye" style="justify-content:flex-start">WHAT WE DO</p><h2>Services across four divisions</h2>
+<div class="tabs" role="tablist" aria-label="Divisions"><button role="tab" id="tab-software" aria-controls="pn-software" aria-selected="true" class="tb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>Software Development</button><button role="tab" id="tab-education" aria-controls="pn-education" aria-selected="false" class="tb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg>Education & Training</button><button role="tab" id="tab-ecommerce" aria-controls="pn-ecommerce" aria-selected="false" class="tb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg>E-commerce & Retail</button><button role="tab" id="tab-ai" aria-controls="pn-ai" aria-selected="false" class="tb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>AI & Automation</button></div><section role="tabpanel" id="pn-software" aria-labelledby="tab-software" class="pn" ><span class="anchor" id="software"></span>
+<div><h3>Software Development</h3><p>Custom digital solutions that power businesses.</p><p class="via">Delivered by: <b>ZevIQ AI</b></p><a class="btn" href="#contact" data-topic="Software Development">Discuss a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Custom LMS development</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>SaaS platform development</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>AI web app development</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Care management &amp; staff rota software</span></li></ul></section><section role="tabpanel" id="pn-education" aria-labelledby="tab-education" class="pn" hidden><span class="anchor" id="education"></span>
+<div><h3>Education & Training</h3><p>Accredited online healthcare training through Healthcare Academy (HCA) London.</p><p class="via">Delivered by: <b>Healthcare Academy (HCA) London</b></p><a class="btn" href="#contact" data-topic="Education & Training">Discuss a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Online healthcare assistant courses</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Corporate staff training for care providers</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>16 Care Certificate induction standards</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>CPD-accredited flexible e-learning courses</span></li></ul></section><section role="tabpanel" id="pn-ecommerce" aria-labelledby="tab-ecommerce" class="pn" hidden><span class="anchor" id="ecommerce"></span>
+<div><h3>E-commerce & Retail</h3><p>Digital commerce solutions with reach across the UK and Pakistan.</p><p class="via">Delivered by: <b>Inspire Click · Inclick · ShadBaad Virsa</b></p><a class="btn" href="#contact" data-topic="E-commerce & Retail">Discuss a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Product research &amp; private label</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>China sourcing &amp; quality control</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Amazon, eBay &amp; Temu management</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Own retail brands and stores</span></li></ul></section><section role="tabpanel" id="pn-ai" aria-labelledby="tab-ai" class="pn" hidden><span class="anchor" id="ai"></span>
+<div><h3>AI & Automation</h3><p>Intelligent solutions to automate, optimise and scale operations.</p><p class="via">Delivered by: <b>ZevIQ AI</b></p><a class="btn" href="#contact" data-topic="AI & Automation">Discuss a project <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<ul><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>AI chatbot development</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>n8n business automation</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>LLM &amp; GPT integration</span></li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Custom AI agents</span></li></ul></section></div></section>
+
+<section class="band" id="clients"><div class="w">
+<div class="cen"><p class="eye">OUR CLIENTS</p><h2>Meet our clients</h2><p style="opacity:.8">Independent businesses with their own customers and websites, supported by Zaware.</p></div>
+<div class="vens"><article class="ven"><div class="vh"><span class="mono">ZA</span><div><h3>ZevIQ AI</h3><small>Artificial Intelligence · UK</small></div></div><p>UK AI and software company building custom software, AI agents and business automation for organisations worldwide.</p><ul><li>AI chatbots &amp; LLM / GPT integration</li><li>n8n business automation</li><li>Custom LMS &amp; SaaS platforms</li><li>AI web apps &amp; care management software</li></ul>
+<a class="vl" href="https://zeviqai.co.uk/" target="_blank" rel="noopener">zeviqai.co.uk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></article><article class="ven"><div class="vh"><span class="mono">HL</span><div><h3>Healthcare Academy (HCA) London</h3><small>Healthcare Education · UK</small></div></div><p>UK healthcare training provider delivering CPD-certified, animation-based eLearning for care homes, home care providers and professionals across adult and children's care settings.</p><ul><li>Online healthcare assistant courses</li><li>Corporate staff training for care providers</li><li>16 Care Certificate induction standards</li><li>CPD-accredited flexible e-learning courses</li></ul> <a class="vl" href="https://hcalondon.co.uk/" target="_blank" rel="noopener">hcalondon.co.uk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></article><article class="ven"><div class="vh"><span class="mono">IC</span><div><h3>Inspire Click</h3><small>E-commerce · UK</small></div></div><p>UK online shop for personal care, protective and everyday hygiene products, with bulk-buy discounts.</p><ul><li>Nitrile, vinyl &amp; latex gloves</li><li>Face masks, aprons &amp; hand sanitiser</li><li>Pimple patches &amp; beauty blenders</li><li>Kitchen rolls &amp; toilet tissue</li></ul>
+<a class="vl" href="https://inspireclick.co.uk/" target="_blank" rel="noopener">inspireclick.co.uk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></article><article class="ven"><div class="vh"><span class="mono">SV</span><div><h3>ShadBaad Virsa</h3><small>Apparel · Pakistan</small></div></div><p>Pakistan-inspired streetwear — graphic tees, cultural designs and custom clothing, made in Pakistan and shipped worldwide.</p><ul><li>Graphic &amp; plain T-shirts</li><li>Premium pullover hoodies</li><li>Activewear</li><li>Custom-design clothing</li></ul>
+<a class="vl" href="https://shadbaad.pk/" target="_blank" rel="noopener">shadbaad.pk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></article><article class="ven"><div class="vh"><span class="mono">I</span><div><h3>Inclick</h3><small>E-commerce · UK</small></div></div><p>Southall-based online store for great-value everyday products.</p><ul><li>Perfumes &amp; fragrances</li><li>Winter accessories</li><li>Beauty &amp; pet care</li><li>Electronics, home appliances &amp; vitamins</li></ul>
+<a class="vl" href="https://inclicks.co.uk/" target="_blank" rel="noopener">inclicks.co.uk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></article></div></div></section>
+
+<section class="band proc"><div class="w"><p class="eye" style="justify-content:flex-start">HOW WE WORK</p><h2>From idea to impact in four steps</h2><ol class="steps"><li><span>1</span><h4>Discover</h4><p>We learn your goals and find the real opportunity.</p></li><li><span>2</span><h4>Plan</h4><p>A clear proposal: scope, timeline and cost.</p></li><li><span>3</span><h4>Build</h4><p>Our teams deliver software, stores, courses or AI.</p></li><li><span>4</span><h4>Scale</h4><p>We measure, support and grow with you.</p></li></ol></div></section>
+
+<section class="band" id="insights"><div class="w">
+<div class="cen"><p class="eye">INSIGHTS</p><h2>Ideas from across the group</h2></div>
+<div class="ins"><article class="in"><div class="ib s"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div><small>E-commerce</small><h3>How to choose a product that sells on Amazon UK</h3><p>Demand, margins and competition — the checks our research team runs before we source anything.</p><a href="#contact" data-topic="How to choose a product that sells on Amazon UK">Ask us about this <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="in"><div class="ib a"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></div><small>AI & Automation</small><h3>Five everyday tasks every small business can automate</h3><p>From order emails to stock alerts: simple automations that save hours each week.</p><a href="#contact" data-topic="Five everyday tasks every small business can automate">Ask us about this <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="in"><div class="ib s"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></div><small>Education</small><h3>Why CPD-accredited training matters for care teams</h3><p>A short guide to accredited online courses, mandatory training and staying compliant in care.</p><a href="#contact" data-topic="Why CPD-accredited training matters for care teams">Ask us about this <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div></div></section>
+
+<section class="band" id="partner" style="padding-top:0"><div class="w"><div class="pt">
+<div><h2>Let's build what's next, together.</h2><p>Investors, suppliers, institutions and businesses — partner with Zaware to grow across education, commerce and AI.</p></div>
+<a class="btn" href="#contact" data-topic="Partnership">Partner With Us <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+
+<section class="band" id="contact" style="padding-top:0"><div class="w ct">
+<div><p class="eye" style="justify-content:flex-start">GET IN TOUCH</p><h2>Tell us what you want to build.</h2><p style="opacity:.8">We'll connect you with the right team across the group.</p>
+<!-- EDIT: put your real email and phone number below -->
+<div class="cinfo"><div><b>Email</b><a href="mailto:info@zaware.org">info@zaware.org</a></div><div><b>Phone</b><a href="tel:+923005118388">+92 300 5118388</a></div><div><b>Offices</b>Abdullah Street Shakar Shah Rd, near Jinnah Mart, Awan Colony, Harīpur,Pakistan</div></div></div>
+<form id="f" action="contact.php" method="post" novalidate><div class="row"><label>Name<input name="name" required maxlength="100" autocomplete="name"></label><label>Email<input name="email" type="email" required maxlength="150" autocomplete="email"></label></div>
+<label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+<label>Area of interest<select id="topic" name="topic"><option>Software Development</option><option>Education & Training</option><option>E-commerce & Retail</option><option>AI & Automation</option><option>Partnership</option></select></label><label>Message<textarea id="msg" name="message" required maxlength="5000" placeholder="A few lines about your goals"></textarea></label>
+<button class="btn" type="submit">Send Message <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="ok" id="ok" role="status" aria-live="polite"></p></form>
+</div></section>
+</main>
+<footer><div class="w"><div class="fg">
+<div><a class="logo" href="#home"><svg width="42" height="42" viewBox="0 0 700 700" aria-hidden="true"><rect x="40" y="40" width="620" height="620" rx="120" fill="#fff" stroke="#fff" stroke-width="22"/><polygon fill="#102033" points="166,178 510,178 202,522 118,522 364,232 122,232"/><polygon fill="#10B7A5" points="520,192 538,192 538,282 478,352 578,352 550,410 420,410 384,458 540,458 540,522 244,522"/></svg><span>Zawar<em>e</em></span></a><p style="opacity:.8;margin-top:14px">Business Consultancy &amp; Technology Group. Building connected businesses for a smarter future.</p></div>
+<div><h4>Clients</h4><ul><li><a href="https://zeviqai.co.uk/" target="_blank" rel="noopener">ZevIQ AI ↗</a></li><li><a href="https://hcalondon.co.uk/" target="_blank" rel="noopener">HCA London ↗</a></li><li><a href="https://inspireclick.co.uk/" target="_blank" rel="noopener">Inspire Click ↗</a></li><li><a href="https://shadbaad.pk/" target="_blank" rel="noopener">ShadBaad Virsa ↗</a></li><li><a href="https://inclicks.co.uk/" target="_blank" rel="noopener">Inclick ↗</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="services.html#software" data-tab="software">Software Development</a></li><li><a href="services.html#education" data-tab="education">Education & Training</a></li><li><a href="services.html#ecommerce" data-tab="ecommerce">E-commerce & Retail</a></li><li><a href="services.html#ai" data-tab="ai">AI & Automation</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About</a></li><li><a href="insights.html">Insights</a></li><li><a href="partner.html">Partner with us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a href="contact.html">Send a message</a></li><li><a href="mailto:info@zaware.org">info@zaware.org</a></li><li><a href="partner.html">Partnerships</a></li></ul></div>
+</div>
+<div class="base"><span>© 2026 Zaware Group of Companies</span><a href="#home">Back to top ↑</a></div></div></footer>
+<div class="mod" id="md" role="dialog" aria-modal="true" aria-label="Zaware overview"><div class="mb"><button class="x" id="mx" aria-label="Close">×</button>
+<div class="slide on"><div class="si"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></div><h3>Software Development</h3><p style="opacity:.85">Custom digital solutions that power businesses.</p><p style="opacity:.7">Custom LMS development · SaaS platform development · AI web app development · Care management & staff rota software</p></div><div class="slide"><div class="si"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></div><h3>Education & Training</h3><p style="opacity:.85">Accredited online healthcare training through Healthcare Academy (HCA) London.</p><p style="opacity:.7">Online healthcare assistant courses · Corporate staff training for care providers · 16 Care Certificate induction standards · CPD-accredited flexible e-learning courses</p></div><div class="slide"><div class="si"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></div><h3>E-commerce & Retail</h3><p style="opacity:.85">Digital commerce solutions with reach across the UK and Pakistan.</p><p style="opacity:.7">Product research & private label · China sourcing & quality control · Amazon, eBay & Temu management · Own retail brands and stores</p></div><div class="slide"><div class="si"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3>AI & Automation</h3><p style="opacity:.85">Intelligent solutions to automate, optimise and scale operations.</p><p style="opacity:.7">AI chatbot development · n8n business automation · LLM & GPT integration · Custom AI agents</p></div>
+<div class="bar"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div class="cta" style="margin:18px 0 0"><a class="btn" href="#clients" id="mgo">Explore Our Clients</a></div></div></div>
+<script>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const bg=$('#bg'),lk=$('#lk');bg.addEventListener('click',()=>{const o=lk.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+const dd=$('#dd'),ddb=$('#ddb');ddb.addEventListener('click',e=>{e.stopPropagation();const o=dd.classList.toggle('open');ddb.setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(!dd.contains(e.target)){dd.classList.remove('open');ddb.setAttribute('aria-expanded','false')}});
+lk.addEventListener('click',e=>{if(e.target.closest('a')){lk.classList.remove('open');dd.classList.remove('open')}});
+const tabs=$$('.tb');function show(k){tabs.forEach(t=>{const on=t.id==='tab-'+k;t.setAttribute('aria-selected',on);$('#pn-'+t.id.slice(4)).hidden=!on})}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(t.id.slice(4)));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.id.slice(4))}})});
+const keys=['software','education','ecommerce','ai'];
+function route(){const h=location.hash.slice(1);if(keys.includes(h))show(h)}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const h=a.getAttribute('href').slice(1);if(keys.includes(h))show(h)}));
+window.addEventListener('hashchange',route);route();
+const sel=$('#topic'),msg=$('#msg');$$('[data-topic]').forEach(a=>a.addEventListener('click',()=>{const t=a.dataset.topic;[...sel.options].forEach((o,i)=>{if(o.text===t)sel.selectedIndex=i});msg.value='I would like to discuss: '+t}));
+const fm=$('#f'),ok=$('#ok'),sb=fm.querySelector('button[type=submit]');
+function say(t,bad){ok.textContent=t;ok.classList.toggle('err',!!bad);ok.style.display='block'}
+fm.addEventListener('submit',async e=>{e.preventDefault();
+if(!fm.checkValidity()){fm.reportValidity();return}
+sb.disabled=true;const old=sb.innerHTML;sb.textContent='Sending…';
+try{const res=await window.zSend(fm);if(res.ok){say('Thank you! Your message has been sent — we will get back to you soon.');fm.reset()}else say(res.error,true)}
+catch(_){say('Sorry, your message could not be sent. Please email us directly at info@zaware.org.',true)}
+finally{sb.disabled=false;sb.innerHTML=old}});
+const md=$('#md'),sl=$$('.slide'),bars=$$('.bar i');let si=0,tm;
+function go(i){si=i;sl.forEach((s,j)=>s.classList.toggle('on',j===i));bars.forEach((b,j)=>{b.className=j<i?'done':'';if(j===i){void b.offsetWidth;b.className='run'}});clearTimeout(tm);tm=setTimeout(()=>go((i+1)%sl.length),4000)}
+$('#pl').addEventListener('click',()=>{md.classList.add('open');go(0);$('#mx').focus()});
+function close(){md.classList.remove('open');clearTimeout(tm);$('#pl').focus()}
+$('#mx').addEventListener('click',close);$('#mgo').addEventListener('click',close);md.addEventListener('click',e=>{if(e.target===md)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&md.classList.contains('open'))close()});
+}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* scroll progress */
+const pg=document.createElement('div');pg.className='prog';document.body.appendChild(pg);
+addEventListener('scroll',()=>{const h=document.documentElement;pg.style.transform='scaleX('+(scrollY/(h.scrollHeight-innerHeight||1))+')'},{passive:true});
+/* reveal */
+const rv=$$('.eco,.ven,.in,.steps li,.st,.cinfo div,.pt,.cen,.pn,form,.band h2');
+rv.forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--dl',(i%4)*.08+'s')});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}}),{threshold:.12});
+rv.forEach(e=>io.observe(e));
+/* tilt + spotlight cards */
+if(!RM&&matchMedia('(hover:hover)').matches){
+$$('.eco,.ven,.in').forEach(c=>{c.classList.add('tl');
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+c.style.transform='perspective(900px) rotateY('+((x-.5)*12)+'deg) rotateX('+((.5-y)*12)+'deg) translateY(-6px)';
+c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});
+c.addEventListener('pointerleave',()=>{c.style.transform=''})});
+const hero=$('.hero'),gl=document.createElement('div');gl.className='glow';hero.appendChild(gl);
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();gl.style.left=e.clientX-r.left+'px';gl.style.top=e.clientY-r.top+'px'});
+$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.25-2)+'px)'});b.addEventListener('pointerleave',()=>b.style.transform='')})}
+/* ===== THREE.JS HERO ===== */
+const stage=$('.stage');if(!stage||!window.THREE)return;
+let ren;try{ren=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'})}catch(_){return}
+const T=THREE,cv=ren.domElement;cv.className='gl';cv.setAttribute('aria-hidden','true');stage.appendChild(cv);document.body.classList.add('has-gl');
+ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.outputEncoding=T.sRGBEncoding;
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(36,1,.1,100);cam.position.set(0,0,16.5);
+const NAVY=0x102033,TEAL=0x10B7A5,ORG=0xF26A3D;
+sc.add(new T.AmbientLight(0xffffff,1.15));
+const k=new T.DirectionalLight(0xffffff,1.1);k.position.set(4,6,8);sc.add(k);
+const p1=new T.PointLight(TEAL,.5,30);p1.position.set(-6,-2,5);sc.add(p1);
+const p2=new T.PointLight(ORG,1.6,30);p2.position.set(6,4,4);sc.add(p2);
+const root=new T.Group();sc.add(root);
+/* extruded logo built from the real logo polygons */
+function shp(pts){const s=new T.Shape();pts.forEach(([x,y],i)=>{const X=(x-350)*.0105,Y=-(y-350)*.0105;i?s.lineTo(X,Y):s.moveTo(X,Y)});s.closePath();return s}
+const bev={depth:.55,bevelEnabled:true,bevelThickness:.06,bevelSize:.05,bevelSegments:3};
+const logo=new T.Group();
+const z1=new T.Mesh(new T.ExtrudeGeometry(shp([[166,178],[510,178],[202,522],[118,522],[364,232],[122,232]]),bev),new T.MeshStandardMaterial({color:0xffffff,metalness:.05,roughness:.45}));
+const z2=new T.Mesh(new T.ExtrudeGeometry(shp([[520,192],[538,192],[538,282],[478,352],[578,352],[550,410],[420,410],[384,458],[540,458],[540,522],[244,522]]),{...bev,depth:.8}),new T.MeshStandardMaterial({color:TEAL,metalness:.4,roughness:.25,emissive:TEAL,emissiveIntensity:.12}));
+logo.add(z1,z2);
+function rr(w,h,r){const s=new T.Shape(),x=-w/2,y=-h/2;s.moveTo(x+r,y);s.lineTo(x+w-r,y);s.quadraticCurveTo(x+w,y,x+w,y+r);s.lineTo(x+w,y+h-r);s.quadraticCurveTo(x+w,y+h,x+w-r,y+h);s.lineTo(x+r,y+h);s.quadraticCurveTo(x,y+h,x,y+h-r);s.lineTo(x,y+r);s.quadraticCurveTo(x,y,x+r,y);return s}
+const plate=new T.Mesh(new T.ExtrudeGeometry(rr(5.2,5.2,1.2),{depth:.35,bevelEnabled:true,bevelThickness:.1,bevelSize:.1,bevelSegments:4}),new T.MeshStandardMaterial({color:NAVY,metalness:.15,roughness:.55}));
+plate.position.z=-.55;logo.add(plate);
+logo.position.set(0,0,0);logo.scale.setScalar(.72);
+const rim=new T.Mesh(new T.TorusGeometry(2.55,.025,12,160),new T.MeshBasicMaterial({color:TEAL}));rim.position.z=-.2;root.add(rim);
+const rim2=new T.Mesh(new T.TorusGeometry(3.15,.015,12,160),new T.MeshBasicMaterial({color:ORG,transparent:true,opacity:.4}));rim2.rotation.x=1.2;root.add(rim2);
+root.add(logo);
+/* division tiles: rounded navy glass cards, teal edge, orange accent */
+const defs=[['Software\nDevelopment','#software','code'],['Education\n& Training','#education','edu'],['E-commerce\n& Retail','#ecommerce','cart'],['AI &\nAutomation','#ai','ai']];
+const ICON={code:'M8 6 2 12l6 6M16 6l6 6-6 6M14 4l-4 16',edu:'M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6',cart:'M3 4h3l2.5 11h10L21 7H7M8.4 19a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0M15.4 19a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0',ai:'M6 6h12v12H6zM9.5 9.5h5v5h-5zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4'};
+function face(label,ic){const S=512,c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');
+const rr=(x,y,w,h,r)=>{g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()};
+rr(0,0,S,S,92);g.clip();
+const bg=g.createLinearGradient(0,0,S,S);bg.addColorStop(0,'#1A3A56');bg.addColorStop(.55,'#102033');bg.addColorStop(1,'#0B1826');g.fillStyle=bg;g.fillRect(0,0,S,S);
+const gl=g.createRadialGradient(S*.28,S*.2,10,S*.28,S*.2,S*.7);gl.addColorStop(0,'rgba(16,183,165,.45)');gl.addColorStop(1,'rgba(16,183,165,0)');g.fillStyle=gl;g.fillRect(0,0,S,S);
+g.strokeStyle='rgba(255,255,255,.07)';g.lineWidth=2;for(let i=64;i<S;i+=64){g.beginPath();g.moveTo(i,0);g.lineTo(i,S);g.moveTo(0,i);g.lineTo(S,i);g.stroke()}
+g.save();g.shadowColor='#10B7A5';g.shadowBlur=36;g.fillStyle='#10B7A5';g.beginPath();g.arc(150,150,78,0,7);g.fill();g.restore();
+g.save();g.translate(150-48,150-48);g.scale(4,4);g.strokeStyle='#fff';g.lineWidth=1.9;g.lineCap='round';g.lineJoin='round';g.stroke(new Path2D(ICON[ic]));g.restore();
+g.fillStyle='#F26A3D';g.beginPath();g.arc(440,72,13,0,7);g.fill();
+g.fillStyle='#fff';g.textAlign='left';g.font='800 56px Urbanist,Arial,sans-serif';label.split('\n').forEach((l,i)=>g.fillText(l,44,314+i*64));
+const bar=g.createLinearGradient(44,0,260,0);bar.addColorStop(0,'#10B7A5');bar.addColorStop(1,'#F26A3D');g.fillStyle=bar;rr(44,452,216,12,6);g.fill();
+g.strokeStyle='#10B7A5';g.lineWidth=7;rr(4,4,S-8,S-8,88);g.stroke();
+const x=new T.CanvasTexture(c);x.encoding=T.sRGBEncoding;x.anisotropy=8;return x}
+const glowTex=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d'),r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(16,183,165,.9)');r.addColorStop(1,'rgba(16,183,165,0)');g.fillStyle=r;g.fillRect(0,0,128,128);return new T.CanvasTexture(c)})();
+const TS=1.9,TD=.36,tgeo=new T.ExtrudeGeometry(rr(TS,TS,.38),{depth:TD,bevelEnabled:true,bevelThickness:.07,bevelSize:.06,bevelSegments:4});tgeo.translate(0,0,-TD/2);
+const sideMat=new T.MeshStandardMaterial({color:TEAL,metalness:.5,roughness:.25,emissive:TEAL,emissiveIntensity:.55}),bodyMat=new T.MeshStandardMaterial({color:NAVY,metalness:.6,roughness:.35});
+const tiles=defs.map((d,i)=>{const g=new T.Group(),body=new T.Mesh(tgeo,[bodyMat,sideMat]);
+const fr=new T.Mesh(new T.PlaneGeometry(TS+.02,TS+.02),new T.MeshBasicMaterial({map:face(d[0],d[2]),transparent:true}));fr.position.z=TD/2+.075;
+const gw=new T.Mesh(new T.PlaneGeometry(3.4,3.4),new T.MeshBasicMaterial({map:glowTex,transparent:true,opacity:.2,depthWrite:false,blending:T.AdditiveBlending}));gw.position.z=-.45;gw.raycast=()=>{};
+g.add(gw,body,fr);body.userData.root=fr.userData.root=g;g.userData={href:d[1],a:i/4*Math.PI*2+Math.PI/4};root.add(g);return g});
+/* particles */
+const N=700,pa=new Float32Array(N*3);for(let i=0;i<N;i++){pa[i*3]=(Math.random()-.5)*22;pa[i*3+1]=(Math.random()-.5)*14;pa[i*3+2]=(Math.random()-.5)*14}
+const pg2=new T.BufferGeometry();pg2.setAttribute('position',new T.BufferAttribute(pa,3));
+const pts=new T.Points(pg2,new T.PointsMaterial({color:TEAL,size:.05,transparent:true,opacity:.8,depthWrite:false}));sc.add(pts);
+/* interaction */
+const ray=new T.Raycaster(),mp=new T.Vector2();let tx=0,ty=0,drag=false,lx=0,ly=0,rx=0,ry=0,hov=null,moved=0;
+function setM(e){const r=cv.getBoundingClientRect();mp.set(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1)}
+cv.addEventListener('pointermove',e=>{setM(e);if(drag){ry+=(e.clientX-lx)*.008;rx+=(e.clientY-ly)*.006;rx=Math.max(-.6,Math.min(.6,rx));moved+=Math.abs(e.clientX-lx);lx=e.clientX;ly=e.clientY}else{tx=mp.x;ty=mp.y}
+ray.setFromCamera(mp,cam);const h=ray.intersectObjects(tiles,true)[0];hov=h?(h.object.userData.root||h.object):null;cv.style.cursor=hov?'pointer':drag?'grabbing':'grab'});
+cv.addEventListener('pointerdown',e=>{drag=true;moved=0;lx=e.clientX;ly=e.clientY;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointerup',e=>{drag=false;if(moved<6&&hov){const h=hov.userData.href;location.hash=h}});
+cv.addEventListener('pointerleave',()=>{hov=null;tx=ty=0});
+let ORB=3.9;function size(){const w=stage.clientWidth*1.08,h=stage.clientHeight*1.12;ren.setSize(w,h,false);cam.aspect=w/h;ORB=w<640?3.0:3.9;cam.position.z=w<640?Math.max(12,(ORB+1.2)/(0.3249*cam.aspect)):16.5;logo.scale.setScalar(w<640?.78:.72);cam.updateProjectionMatrix()}
+size();addEventListener('resize',size);
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(stage);
+const clk=new T.Clock();
+function loop(){requestAnimationFrame(loop);if(!vis)return;const t=clk.getElapsedTime();
+if(!drag&&!RM){ry+=((tx*.45)-ry)*.04;rx+=((-ty*.3)-rx)*.04}
+root.rotation.y=ry+Math.sin(t*.4)*.12;root.rotation.x=rx+.08;
+logo.rotation.y=RM?0:Math.sin(t*.7)*.35;logo.position.y=Math.sin(t*1.2)*.12;
+rim.rotation.z=t*.3;rim2.rotation.z=-t*.4;rim2.rotation.y=t*.2;
+tiles.forEach((m,i)=>{const a=m.userData.a+(RM?0:t*.22),R=ORB;m.position.set(Math.cos(a)*R,Math.sin(a)*R*.62+Math.sin(t*1.3+i)*.18,Math.sin(a)*.8);
+m.rotation.y=-Math.cos(a)*.35;m.rotation.x=Math.sin(a)*.12;const s=m===hov?1.18:1;m.scale.lerp(new T.Vector3(s,s,s),.12)});
+pts.rotation.y=t*.02;pts.position.x=tx*.3;
+ren.render(sc,cam)}
+loop();
+})();
+</script>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv=$('#nc'),box=$('#nw');if(!cv)return;const g=cv.getContext('2d');
+const NAVY='#102033',NAVY2='#16304A',TEAL='#10B7A5',ORG='#F26A3D';
+let W=0,H=0,dpr=1,mx=-1e3,my=-1e3,hov=null,vis=true;
+const divs=[{n:'Software',a:135,c:TEAL},{n:'Education',a:-135,c:TEAL},{n:'E-commerce',a:45,c:TEAL},{n:'AI & Automation',a:-45,c:TEAL}];
+const ven=[{n:'HCA London',p:1,a:-150,u:'https://hcalondon.co.uk/',c:ORG},{n:'ZevIQ AI',p:3,a:-62,u:'https://zeviqai.co.uk/',c:ORG},
+{n:'Inspire Click',p:2,a:12,u:'https://inspireclick.co.uk/',c:ORG},{n:'ShadBaad Virsa',p:2,a:44,u:'https://shadbaad.pk/',c:ORG},{n:'Inclick',p:2,a:76,u:'https://inclicks.co.uk/',c:ORG},
+{n:'ZevIQ AI',p:0,a:128,u:'https://zeviqai.co.uk/',c:ORG,ma:100}];
+const stars=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.4+.3,s:Math.random()*.4+.1}));
+const rad=d=>d*Math.PI/180;
+function layout(){const r=box.getBoundingClientRect();W=r.width;H=r.height;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);
+const cx=W/2,cy=H/2,m=W<700;
+if(m){const sx={'Software':-1,'Education':-1,'E-commerce':1,'AI & Automation':1},sy={'Software':1,'Education':-1,'E-commerce':1,'AI & Automation':-1},ma={'HCA London':-100,'ZevIQ AI':-80,'Your project →':100,'Inspire Click':55,'ShadBaad Virsa':90,'Inclick':125},mdn={'Inspire Click':88,'ShadBaad Virsa':128,'Inclick':88},md=Math.min(112,W*.3);
+divs.forEach(d=>{d.x=cx+sx[d.n]*W*.23;d.y=cy+sy[d.n]*H*.15;d.r=26});
+ven.forEach(v=>{const p=divs[v.p];v.px=p.x;v.py=p.y;const dd=v.md||mdn[v.n]||md,an=(v.ma!==undefined?v.ma:ma[v.n]);v.x=p.x+Math.cos(rad(an))*dd;v.y=p.y+Math.sin(rad(an))*dd;v.r=20})}
+else{const rx1=W*.19,ry1=H*.25,rx2=W*.37,ry2=H*.4;
+divs.forEach(d=>{d.x=cx+Math.cos(rad(d.a))*rx1;d.y=cy+Math.sin(rad(d.a))*ry1;d.r=34});
+ven.forEach(v=>{v.x=cx+Math.cos(rad(v.a))*rx2;v.y=cy+Math.sin(rad(v.a))*ry2;v.r=25;v.px=divs[v.p].x;v.py=divs[v.p].y})}
+core.x=cx;core.y=cy;core.r=m?42:56}
+const core={};
+const L1=new Path2D('M166 178 510 178 202 522 118 522 364 232 122 232Z'),L2=new Path2D('M520 192 538 192 538 282 478 352 578 352 550 410 420 410 384 458 540 458 540 522 244 522Z');
+function line(x1,y1,x2,y2,c,t,k,w){g.strokeStyle=c;g.lineWidth=w;g.globalAlpha=k;g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();g.globalAlpha=1;
+const n=2;for(let i=0;i<n;i++){const u=((t*.18+i/n+x1*.0013)%1);const x=x1+(x2-x1)*u,y=y1+(y2-y1)*u;g.fillStyle=c;g.shadowColor=c;g.shadowBlur=14;g.beginPath();g.arc(x,y,2.8,0,7);g.fill();g.shadowBlur=0}}
+function node(o,t,lab,sz){const h=o===hov,r=o.r*(h?1.15:1);
+g.shadowColor=o.c;g.shadowBlur=h?34:18;g.fillStyle=NAVY2;g.strokeStyle=o.c;g.lineWidth=h?3:2;
+if(o.cta){g.setLineDash([5,5])}g.beginPath();g.arc(o.x,o.y,r,0,7);g.fill();g.stroke();g.setLineDash([]);g.shadowBlur=0;
+g.fillStyle=o.c;g.beginPath();g.arc(o.x,o.y,r*.34,0,7);g.fill();
+g.font=(sz||'700 15px')+' Urbanist,Arial,sans-serif';g.textAlign='center';g.fillStyle='#fff';const tw=g.measureText(lab).width/2+6,lx=Math.max(tw,Math.min(W-tw,o.x));g.fillText(lab,lx,o.y+r+20)}
+function draw(ts){requestAnimationFrame(draw);if(!vis)return;const t=RM?0:ts/1000;g.clearRect(0,0,W,H);
+stars.forEach(s=>{g.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t*s.s*4+s.x*9))+')';g.beginPath();g.arc(s.x*W,s.y*H,s.r,0,7);g.fill()});
+/* links */
+divs.forEach(d=>line(core.x,core.y,d.x,d.y,d.c,t,.55,2));
+ven.forEach(v=>line(v.px,v.py,v.x,v.y,v.c,t+1.3,v===hov?1:.45,v===hov?2.5:1.5));
+/* core */
+const pr=core.r+10+Math.sin(t*2)*5;g.strokeStyle=TEAL;g.globalAlpha=.35;g.lineWidth=2;g.beginPath();g.arc(core.x,core.y,pr+16,0,7);g.stroke();g.globalAlpha=.6;g.strokeStyle=ORG;g.beginPath();g.arc(core.x,core.y,pr+36+Math.sin(t*1.4)*4,0,7);g.setLineDash([2,10]);g.stroke();g.setLineDash([]);g.globalAlpha=1;
+g.shadowColor=TEAL;g.shadowBlur=50;g.fillStyle='#fff';const s=core.r*2;g.beginPath();g.roundRect?g.roundRect(core.x-core.r,core.y-core.r,s,s,s*.2):g.rect(core.x-core.r,core.y-core.r,s,s);g.fill();g.shadowBlur=0;
+g.save();g.translate(core.x-core.r*.78,core.y-core.r*.78);const k=core.r*1.56/700;g.scale(k,k);g.fillStyle=NAVY;g.fill(L1);g.fillStyle=TEAL;g.fill(L2);g.restore();
+divs.forEach(d=>node(d,t,(W<700&&d.n==='AI & Automation')?'AI':d.n,'700 15px'));ven.forEach(v=>node(v,t,v.n,'600 14px'))}
+function hit(){hov=null;[...ven,...divs].forEach(o=>{if(Math.hypot(mx-o.x,my-o.y)<o.r+8)hov=o});cv.style.cursor=hov&&hov.u?'pointer':'default'}
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;hit()});
+cv.addEventListener('pointerleave',()=>{mx=my=-1e3;hov=null});
+cv.addEventListener('click',()=>{if(hov&&hov.u){hov.u[0]==='#'?location.hash=hov.u:window.open(hov.u,'_blank','noopener')}});
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(box);
+layout();addEventListener('resize',layout);if(matchMedia('(hover:none)').matches){const h=document.querySelector('.hint');if(h)h.textContent='Tap a client to open its website';}requestAnimationFrame(draw);
+/* counters */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io.unobserve(x.target);const n=+x.target.dataset.n,t0=performance.now();
+const f=now=>{const p=Math.min((now-t0)/1400,1);x.target.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};RM?x.target.textContent=n:requestAnimationFrame(f)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
+})();
+</script>
+<script src="assets/fx.js"></script></body></html>
